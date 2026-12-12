@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ojenkinsx"
-version = "1.0.0"
+version = "1.0"
 description = "Offline Jenkins hardening auditor — reads a JENKINS_HOME (config.xml, credentials, users, jobs, script approvals, plugins with a CVE/advisory KB, jenkins.war, JCasC, init.groovy.d, filesystem hygiene) with CWE/ATT&CK mapping, A–F grade and SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
