@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OJenkinsX
+GenericName=Offline Jenkins Hardening Auditor
+Comment=Offline Jenkins hardening auditor — JENKINS_HOME config.xml, credentials, users, jobs, script approvals, plugins (CVE KB), JCasC, init.groovy.d; CWE/ATT&CK, A–F grade & SARIF
+Exec=OJenkinsX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OJenkinsX;owlsec;jenkins;cicd;hardening;jcasc;plugins;credentials;audit;
+StartupNotify=true
